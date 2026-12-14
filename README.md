@@ -4,11 +4,11 @@ A Python-based multiple-choice quiz application that presents questions sequenti
 
 ## Overview
 
-The **Multiple Choice Quiz System** is a console-based quiz program designed to deliver four-option multiple-choice questions one at a time, track participant responses, apply scoring rules, and provide immediate feedback along with a summary of results.
+The **Multiple Choice Quiz System** is a console-based quiz program designed to deliver four option multiple choice questions one at a time, track participant responses, apply scoring rules, and provide immediate feedback along with a summary of results.
 
 ## Objectives
 
-* Prepare a set of multiple-choice questions with four options each.
+* Prepare a set of multiple choice questions with four options each.
 * Display questions one at a time.
 * Accept and validate the participant's selected option.
 * Compare each response with the correct answer.
@@ -31,11 +31,11 @@ The **Multiple Choice Quiz System** is a console-based quiz program designed to 
 * Participant's selected responses
 * Count of correct and incorrect answers
 * Final score and percentage
-* Performance/result message based on the final score
+* Performance message based on the final score
 
 ## Technologies Used
 
 * **Language:** Python
 * **Version Control & Hosting:** Git, GitHub
-* **Editor / IDE:** Visual Studio Code (VS Code)
+* ** IDE:** Visual Studio Code (VS Code)
 ```[cite: 1]
