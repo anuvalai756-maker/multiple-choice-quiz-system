@@ -37,5 +37,5 @@ The **Multiple Choice Quiz System** is a console-based quiz program designed to 
 
 * **Language:** Python
 * **Version Control & Hosting:** Git, GitHub
-* ** IDE:** Visual Studio Code (VS Code)
+* **IDE:** Visual Studio Code (VS Code)
 ```[cite: 1]
