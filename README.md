@@ -1,6 +1,6 @@
 # Multiple Choice Quiz System
 
-A Python-based multiple-choice quiz application that presents questions sequentially, validates user input, evaluates responses, and computes the participant's final score and percentage.
+A Python based multiple choice quiz application that presents questions sequentially, validates user input, evaluates responses, and computes the participant's final score and percentage.
 
 ## Overview
 
@@ -21,7 +21,7 @@ The **Multiple Choice Quiz System** is a console-based quiz program designed to 
 
 ## Features
 
-* **User-Friendly Input System:** Prompts participants clearly and validates selected options.
+* **User Friendly Input System:** Prompts participants clearly and validates selected options.
 * **Automated Marks Calculation:** Automatically awards points for correct answers and applies optional negative marking rules.
 * **Simple Interface:** Clean, straightforward flow for reading questions, viewing answers, and checking results.
 
