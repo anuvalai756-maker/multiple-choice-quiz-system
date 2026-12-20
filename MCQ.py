@@ -1,52 +1,52 @@
 QUESTIONS = [
     
     {
-        "question": "Which part of the brain is responsible for regulating balance and coordination?",
+        "question": "python is a ____?",
         "options": {
-            "A": "Cerebellum",
-            "B": "Cerebrum",
-            "C": "Brainstem",
-            "D": "Hypothalamus",
+            "A": "interpreted language",      
+            "B": "compiled language",
+            "C": "scripting language",
+            "D": "functional language",
         },
         "answer": "A",
     },
     {
-        "question": "What is the time complexity of the binary search algorithm?",
+        "question": "Which key word is used to define a function in Python?",
         "options": {
-            "A": "O(n)",
-            "B": "O(log n)",
-            "C": "O(n^2)",
-            "D": "O(1)",
+            "A": "def",
+            "B": "function",
+            "C": "lambda",
+            "D": "create",
+        },
+        "answer": "A",
+    },
+    {
+        "question": "which of the following is used to define a block of code in pyhton language?",
+        "options": {
+            "A": "indentation",
+            "B": "keys",
+            "C": "Functions",
+            "D": "brackets",
+        },
+        "answer": "A",
+    },
+    {
+        "question": "which is the correct extension for a Python file?",
+        "options": {
+            "A": ".txt",
+            "B": ".py",
+            "C": ".java",
+            "D": ".exe",
         },
         "answer": "B",
     },
     {
-        "question": "How many select lines are needed for a 32-to-1 multiplexer?",
+        "question": "Which of the following character is used to give single line comments in Python?",
         "options": {
-            "A": "Six",
-            "B": "Four",
-            "C": "Five",
-            "D": "Thirty-two",
-        },
-        "answer": "C",
-    },
-    {
-        "question": "Which language is primarily used to style web pages?",
-        "options": {
-            "A": "HTML",
-            "B": "Python",
-            "C": "SQL",
-            "D": "CSS",
-        },
-        "answer": "D",
-    },
-    {
-        "question": "What is the chemical formula for water?",
-        "options": {
-            "A": "H2O",
-            "B": "CO2",
-            "C": "NaCl",
-            "D": "O2",
+            "A": "#",
+            "B": "//",
+            "C": "/*",
+            "D": "<!--",
         },
         "answer": "A",
     },
