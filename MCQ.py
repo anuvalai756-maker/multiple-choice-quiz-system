@@ -21,7 +21,7 @@ QUESTIONS = [
         "answer": "A",
     },
     {
-        "question": "which of the following is used to define a block of code in pyhton language?",
+        "question": "which of the following is used to define a block of code in pyhton Language?",
         "options": {
             "A": "indentation",
             "B": "keys",
